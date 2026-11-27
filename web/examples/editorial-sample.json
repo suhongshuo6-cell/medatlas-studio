@@ -1,0 +1,226 @@
+{
+  "brief": {
+    "institution": "澄湾国际医疗中心",
+    "institutionEn": "Clearbay International Medical Centre",
+    "market": "SG",
+    "topic": "首次来华就诊准备",
+    "goal": "获取预约前咨询",
+    "copyStyle": "patient_guide",
+    "length": "standard",
+    "landingUrl": ""
+  },
+  "facts": [
+    {
+      "id": "F01",
+      "zh": "国际服务台可用英语解答预约流程问题。",
+      "en": "The international desk answers questions about booking in English.",
+      "source": "国际服务台说明 · 示例"
+    },
+    {
+      "id": "F02",
+      "zh": "首次到访者可在出行前索取就诊准备清单。",
+      "en": "First-time visitors can request a preparation checklist before travelling.",
+      "source": "首次就诊指南 · 示例"
+    },
+    {
+      "id": "F03",
+      "zh": "预约时间须经服务台确认。",
+      "en": "Appointment times are confirmed by the international desk.",
+      "source": "预约流程说明 · 示例"
+    },
+    {
+      "id": "F04",
+      "zh": "如已收到转诊信，可在预约前向服务台询问提交方式。",
+      "en": "Visitors who already have a referral letter can ask the desk how to submit it before booking.",
+      "source": "转介材料说明 · 示例"
+    },
+    {
+      "id": "F05",
+      "zh": "行程变动时，请联系服务台核对预约时间。",
+      "en": "If travel plans change, visitors should contact the desk to check their appointment time.",
+      "source": "预约变更说明 · 示例"
+    }
+  ],
+  "channels": [
+    "instagram",
+    "linkedin",
+    "facebook"
+  ],
+  "mode": "ondevice",
+  "drafts": [
+    {
+      "channel": "instagram",
+      "title": "Before your first clinic visit in China",
+      "body": "For readers in Singapore\n\nUse these notes from Clearbay International Medical Centre to decide what to ask before you book.\n\nCan I use English throughout the visit?\nThe international desk answers questions about booking in English.\nIt helps to separate two conversations: arranging a visit and speaking with the clinician. If you would like interpreting support in the consulting room, name the language when you ask. Check what is available for that part of the visit before making plans around it.\n\nWhich question should I ask first?\nStart with the point that holds up your next step: which department to contact about booking, whether to mention an earlier report, or how to recognise an appointment confirmation. Name that point in your opening message so the desk can direct your question.\n\nWhat the service desk says\n• First-time visitors can request a preparation checklist before travelling.\n• Appointment times are confirmed by the international desk.\n• Visitors who already have a referral letter can ask the desk how to submit it before booking.\n• If travel plans change, visitors should contact the desk to check their appointment time.",
+      "cta": "Save these notes, then use the institution’s official contact channel to ask about booking.",
+      "factIds": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05"
+      ],
+      "candidateFactCount": 5,
+      "copyStyle": "patient_guide",
+      "length": "standard",
+      "editorialFocus": "Which question should I ask first?",
+      "status": "pending",
+      "review": null,
+      "version": 1,
+      "wordCount": 183,
+      "characterCount": 1282,
+      "lengthNote": "",
+      "frameTranslations": {
+        "Before your first clinic visit in China": "首次来华就诊前，需要了解什么",
+        "Use these notes from Clearbay International Medical Centre to decide what to ask before you book.": "使用来自澄湾国际医疗中心的这些笔记，在预订前决定要问什么。"
+      },
+      "frameSource": {
+        "title": "reviewed",
+        "intro": "generated"
+      },
+      "findings": [],
+      "contentId": "001879a2e89e-instagram-v1",
+      "bilingual": {
+        "runId": "001879a2e89e4312b245bf1c3de428a3",
+        "channel": "instagram",
+        "version": 1,
+        "translatorVersion": 3,
+        "en": {
+          "title": "Before your first clinic visit in China",
+          "body": "For readers in Singapore\n\nUse these notes from Clearbay International Medical Centre to decide what to ask before you book.\n\nCan I use English throughout the visit?\nThe international desk answers questions about booking in English.\nIt helps to separate two conversations: arranging a visit and speaking with the clinician. If you would like interpreting support in the consulting room, name the language when you ask. Check what is available for that part of the visit before making plans around it.\n\nWhich question should I ask first?\nStart with the point that holds up your next step: which department to contact about booking, whether to mention an earlier report, or how to recognise an appointment confirmation. Name that point in your opening message so the desk can direct your question.\n\nWhat the service desk says\n• First-time visitors can request a preparation checklist before travelling.\n• Appointment times are confirmed by the international desk.\n• Visitors who already have a referral letter can ask the desk how to submit it before booking.\n• If travel plans change, visitors should contact the desk to check their appointment time.",
+          "cta": "Save these notes, then use the institution’s official contact channel to ask about booking."
+        },
+        "zh": {
+          "title": "首次来华就诊前，需要了解什么",
+          "body": "致新加坡读者\n\n使用来自澄湾国际医疗中心的这些笔记，在预订前决定要问什么。\n\n整个就诊过程都能使用英语吗？\n国际服务台可用英语解答预约流程问题。\n预约沟通和诊间交流是两件事。如果希望在诊室得到口译支持，咨询时请说清所需语言。先了解诊间能提供哪些支持，再据此安排行程。\n\n先问哪一个就诊问题？\n先问卡住下一步的那件事：预约应联系哪个科室、是否要提及既往报告，还是怎样判断预约已经确认。第一条消息就说清楚，有助于服务台把问题转给适当的人。\n\n服务台已说明的事项\n• 首次到访者可在出行前索取就诊准备清单。\n• 预约时间须经服务台确认。\n• 如已收到转诊信，可在预约前向服务台询问提交方式。\n• 行程变动时，请联系服务台核对预约时间。",
+          "cta": "收藏这些提示，再通过机构的官方联系方式咨询预约事宜。"
+        },
+        "source": "translation"
+      }
+    },
+    {
+      "channel": "linkedin",
+      "title": "Briefing patients about a first clinic visit in China",
+      "body": "These notes from Clearbay International Medical Centre provide guidance on how to coordinate and prepare for a first clinic visit in China for patients visiting from Singapore.\n\nCan I use English throughout the visit?\nThe international desk answers questions about booking in English.\nIt helps to separate two conversations: arranging a visit and speaking with the clinician. If you would like interpreting support in the consulting room, name the language when you ask. Check what is available for that part of the visit before making plans around it.\n\nWhich question should I ask first?\nStart with the point that holds up your next step: which department to contact about booking, whether to mention an earlier report, or how to recognise an appointment confirmation. Name that point in your opening message so the desk can direct your question.\n\nWhat the service desk says\nFirst-time visitors can request a preparation checklist before travelling.\nAppointment times are confirmed by the international desk.\nVisitors who already have a referral letter can ask the desk how to submit it before booking.\nIf travel plans change, visitors should contact the desk to check their appointment time.",
+      "cta": "Helping someone plan a visit? Use the institution’s official contact channel to ask about the appointment process.",
+      "factIds": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05"
+      ],
+      "candidateFactCount": 5,
+      "copyStyle": "patient_guide",
+      "length": "standard",
+      "editorialFocus": "Which question should I ask first?",
+      "status": "pending",
+      "review": null,
+      "version": 1,
+      "wordCount": 190,
+      "characterCount": 1364,
+      "lengthNote": "",
+      "frameTranslations": {
+        "Briefing patients about a first clinic visit in China": "向患者说明首次来华就诊的准备事项",
+        "These notes from Clearbay International Medical Centre provide guidance on how to coordinate and prepare for a first clinic visit in China for patients visiting from Singapore.": "这些来自澄湾国际医疗中心的笔记提供了如何协调并准备为从新加坡来访的患者在中国进行首次门诊访问的指导。"
+      },
+      "frameSource": {
+        "title": "reviewed",
+        "intro": "generated"
+      },
+      "findings": [],
+      "contentId": "001879a2e89e-linkedin-v1",
+      "bilingual": {
+        "runId": "001879a2e89e4312b245bf1c3de428a3",
+        "channel": "linkedin",
+        "version": 1,
+        "translatorVersion": 3,
+        "en": {
+          "title": "Briefing patients about a first clinic visit in China",
+          "body": "These notes from Clearbay International Medical Centre provide guidance on how to coordinate and prepare for a first clinic visit in China for patients visiting from Singapore.\n\nCan I use English throughout the visit?\nThe international desk answers questions about booking in English.\nIt helps to separate two conversations: arranging a visit and speaking with the clinician. If you would like interpreting support in the consulting room, name the language when you ask. Check what is available for that part of the visit before making plans around it.\n\nWhich question should I ask first?\nStart with the point that holds up your next step: which department to contact about booking, whether to mention an earlier report, or how to recognise an appointment confirmation. Name that point in your opening message so the desk can direct your question.\n\nWhat the service desk says\nFirst-time visitors can request a preparation checklist before travelling.\nAppointment times are confirmed by the international desk.\nVisitors who already have a referral letter can ask the desk how to submit it before booking.\nIf travel plans change, visitors should contact the desk to check their appointment time.",
+          "cta": "Helping someone plan a visit? Use the institution’s official contact channel to ask about the appointment process."
+        },
+        "zh": {
+          "title": "向患者说明首次来华就诊的准备事项",
+          "body": "这些来自澄湾国际医疗中心的笔记提供了如何协调并准备为从新加坡来访的患者在中国进行首次门诊访问的指导。\n\n整个就诊过程都能使用英语吗？\n国际服务台可用英语解答预约流程问题。\n预约沟通和诊间交流是两件事。如果希望在诊室得到口译支持，咨询时请说清所需语言。先了解诊间能提供哪些支持，再据此安排行程。\n\n先问哪一个就诊问题？\n先问卡住下一步的那件事：预约应联系哪个科室、是否要提及既往报告，还是怎样判断预约已经确认。第一条消息就说清楚，有助于服务台把问题转给适当的人。\n\n服务台已说明的事项\n首次到访者可在出行前索取就诊准备清单。\n预约时间须经服务台确认。\n如已收到转诊信，可在预约前向服务台询问提交方式。\n行程变动时，请联系服务台核对预约时间。",
+          "cta": "正在帮别人安排就诊？您可以通过机构的官方联系方式了解预约流程。"
+        },
+        "source": "translation"
+      }
+    },
+    {
+      "channel": "facebook",
+      "title": "Helping someone prepare for a first clinic visit in China",
+      "body": "If a relative in Singapore is considering a first clinic visit in China, read these notes from Clearbay International Medical Centre together and decide which questions to raise.\n\nCan I use English throughout the visit?\nThe international desk answers questions about booking in English.\nIt helps to separate two conversations: arranging a visit and speaking with the clinician. If you would like interpreting support in the consulting room, name the language when you ask. Check what is available for that part of the visit before making plans around it.\n\nWhich question should I ask first?\nStart with the point that holds up your next step: which department to contact about booking, whether to mention an earlier report, or how to recognise an appointment confirmation. Name that point in your opening message so the desk can direct your question.\n\nWhat the service desk says\n– First-time visitors can request a preparation checklist before travelling.\n– Appointment times are confirmed by the international desk.\n– Visitors who already have a referral letter can ask the desk how to submit it before booking.\n– If travel plans change, visitors should contact the desk to check their appointment time.",
+      "cta": "Have a booking question? Use the institution’s official contact channel before making travel plans.",
+      "factIds": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05"
+      ],
+      "candidateFactCount": 5,
+      "copyStyle": "patient_guide",
+      "length": "standard",
+      "editorialFocus": "Which question should I ask first?",
+      "status": "pending",
+      "review": null,
+      "version": 1,
+      "wordCount": 191,
+      "characterCount": 1363,
+      "lengthNote": "",
+      "frameTranslations": {
+        "Helping someone prepare for a first clinic visit in China": "帮助亲友准备首次来华就诊",
+        "If a relative in Singapore is considering a first clinic visit in China, read these notes from Clearbay International Medical Centre together and decide which questions to raise.": "如果新加坡的家人正在考虑首次来华就诊，可以共同阅读澄湾国际医疗中心的服务说明，商量需要询问什么。"
+      },
+      "frameSource": {
+        "title": "reviewed",
+        "intro": "reviewed"
+      },
+      "findings": [],
+      "contentId": "001879a2e89e-facebook-v1",
+      "bilingual": {
+        "runId": "001879a2e89e4312b245bf1c3de428a3",
+        "channel": "facebook",
+        "version": 1,
+        "translatorVersion": 3,
+        "en": {
+          "title": "Helping someone prepare for a first clinic visit in China",
+          "body": "If a relative in Singapore is considering a first clinic visit in China, read these notes from Clearbay International Medical Centre together and decide which questions to raise.\n\nCan I use English throughout the visit?\nThe international desk answers questions about booking in English.\nIt helps to separate two conversations: arranging a visit and speaking with the clinician. If you would like interpreting support in the consulting room, name the language when you ask. Check what is available for that part of the visit before making plans around it.\n\nWhich question should I ask first?\nStart with the point that holds up your next step: which department to contact about booking, whether to mention an earlier report, or how to recognise an appointment confirmation. Name that point in your opening message so the desk can direct your question.\n\nWhat the service desk says\n– First-time visitors can request a preparation checklist before travelling.\n– Appointment times are confirmed by the international desk.\n– Visitors who already have a referral letter can ask the desk how to submit it before booking.\n– If travel plans change, visitors should contact the desk to check their appointment time.",
+          "cta": "Have a booking question? Use the institution’s official contact channel before making travel plans."
+        },
+        "zh": {
+          "title": "帮助亲友准备首次来华就诊",
+          "body": "如果新加坡的家人正在考虑首次来华就诊，可以共同阅读澄湾国际医疗中心的服务说明，商量需要询问什么。\n\n整个就诊过程都能使用英语吗？\n国际服务台可用英语解答预约流程问题。\n预约沟通和诊间交流是两件事。如果希望在诊室得到口译支持，咨询时请说清所需语言。先了解诊间能提供哪些支持，再据此安排行程。\n\n先问哪一个就诊问题？\n先问卡住下一步的那件事：预约应联系哪个科室、是否要提及既往报告，还是怎样判断预约已经确认。第一条消息就说清楚，有助于服务台把问题转给适当的人。\n\n服务台已说明的事项\n– 首次到访者可在出行前索取就诊准备清单。\n– 预约时间须经服务台确认。\n– 如已收到转诊信，可在预约前向服务台询问提交方式。\n– 行程变动时，请联系服务台核对预约时间。",
+          "cta": "想了解预约事宜？建议在安排行程前通过机构的官方渠道咨询。"
+        },
+        "source": "translation"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "name": "读取活动简报",
+      "detail": "Singapore · 3 个渠道"
+    },
+    {
+      "name": "建立事实依据",
+      "detail": "已索引 F01、F02、F03、F04、F05"
+    },
+    {
+      "name": "分渠道撰写",
+      "detail": "患者教育指南 · Instagram / LinkedIn / Facebook"
+    },
+    {
+      "name": "运行风险筛查",
+      "detail": "0 条规则提示，匹配结果供审核人复核。"
+    },
+    {
+      "name": "进入人工审核",
+      "detail": "3 份英文草稿等待签核。"
+    }
+  ],
+  "runId": "001879a2e89e4312b245bf1c3de428a3",
+  "createdAt": "2026-11-26T09:18:15.252+00:00"
+}

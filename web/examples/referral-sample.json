@@ -1,0 +1,131 @@
+{
+  "brief": {
+    "institution": "澄湾国际医疗中心",
+    "institutionEn": "Clearbay International Medical Centre",
+    "market": "SG",
+    "topic": "肿瘤专科第二诊疗意见：如何交接转诊资料",
+    "goal": "引导机构转介咨询",
+    "copyStyle": "referral",
+    "length": "deep",
+    "landingUrl": ""
+  },
+  "facts": [
+    {
+      "id": "R01",
+      "zh": "转诊服务台可在来华前答复有关肿瘤专科第二诊疗意见的流程咨询。",
+      "en": "Before travel, the referral desk answers questions about requesting an oncology second opinion.",
+      "source": "专科转诊资料说明 · 虚构机构示例"
+    },
+    {
+      "id": "R02",
+      "zh": "申请表设有转诊医生希望讨论的问题及回复联系人两个栏目。",
+      "en": "The request form has fields for the referring clinician’s question and a contact person for the reply.",
+      "source": "专科转诊资料说明 · 虚构机构示例"
+    },
+    {
+      "id": "R03",
+      "zh": "接收团队会询问已有病理报告、影像报告的日期与出具机构。",
+      "en": "The intake team asks for the dates and issuing facilities of any available pathology and imaging reports.",
+      "source": "专科转诊资料说明 · 虚构机构示例"
+    },
+    {
+      "id": "R04",
+      "zh": "协调员会先说明资料的私密递交渠道。",
+      "en": "The coordinator explains the private submission route before any records are transferred.",
+      "source": "专科转诊资料说明 · 虚构机构示例"
+    },
+    {
+      "id": "R05",
+      "zh": "确认收到资料不代表专科门诊预约已经确认。",
+      "en": "Acknowledgement of the records does not confirm a specialist appointment.",
+      "source": "专科转诊资料说明 · 虚构机构示例"
+    },
+    {
+      "id": "R06",
+      "zh": "团队在讨论会诊日期前，先告知转诊方还缺哪些材料。",
+      "en": "Before discussing a consultation date, the team tells the referring clinic which items are outstanding.",
+      "source": "专科转诊资料说明 · 虚构机构示例"
+    }
+  ],
+  "channels": [
+    "linkedin"
+  ],
+  "mode": "ondevice",
+  "drafts": [
+    {
+      "channel": "linkedin",
+      "title": "An oncology second opinion: what the referring team should hand over",
+      "body": "For referring teams in Singapore, these service details from Clearbay International Medical Centre can help frame the first enquiry about an oncology second opinion.\n\nWhat is the question for the second opinion?\nBefore travel, the referral desk answers questions about requesting an oncology second opinion.\nStart with the question the referring clinician wants the specialist to consider. Put it in a sentence that can travel with the file. If the patient has a separate question, list it in their own words so the receiving team can see both perspectives.\n\nDefine the handover\nStart with the administrative decision that the referring team needs from the receiving institution. Record who owns that question, where the reply should go, and what the visitor can reasonably be told while the answer is pending.\n\nKeep a dated index of reports\nThe intake team asks for the dates and issuing facilities of any available pathology and imaging reports.\nFor each report already available, note its date, the issuing facility and the type of report. Keep the original wording for the facility name. If two documents have similar names, those details help the coordinator identify which one is being discussed.\n\nWhat did the receiving team actually confirm?\nAcknowledgement of the records does not confirm a specialist appointment.\nWhen you update the patient, distinguish the item received from the decision still pending. A handover note can say “documents received; appointment awaiting confirmation” when that matches the reply. Record who will check back and which question remains open.\n\nService information for the referring team\nThe request form has fields for the referring clinician’s question and a contact person for the reply.\nThe coordinator explains the private submission route before any records are transferred.\nBefore discussing a consultation date, the team tells the referring clinic which items are outstanding.",
+      "cta": "If you coordinate referrals, contact the institution through an official channel to ask about its process.",
+      "factIds": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06"
+      ],
+      "candidateFactCount": 6,
+      "copyStyle": "referral",
+      "length": "deep",
+      "editorialFocus": "Define the handover",
+      "status": "pending",
+      "review": null,
+      "version": 1,
+      "wordCount": 299,
+      "characterCount": 2103,
+      "lengthNote": "",
+      "frameTranslations": {
+        "An oncology second opinion: what the referring team should hand over": "肿瘤专科第二意见：转介团队需要交接什么",
+        "For referring teams in Singapore, these service details from Clearbay International Medical Centre can help frame the first enquiry about an oncology second opinion.": "在新加坡协助转介的团队，可以参考澄湾国际医疗中心的以下服务说明，准备与肿瘤专科第二意见有关的首次咨询。"
+      },
+      "frameSource": {
+        "title": "reviewed",
+        "intro": "reviewed"
+      },
+      "findings": [],
+      "contentId": "40db40b5a4c2-linkedin-v1",
+      "bilingual": {
+        "runId": "40db40b5a4c24ae8850044947124c97d",
+        "channel": "linkedin",
+        "version": 1,
+        "translatorVersion": 3,
+        "en": {
+          "title": "An oncology second opinion: what the referring team should hand over",
+          "body": "For referring teams in Singapore, these service details from Clearbay International Medical Centre can help frame the first enquiry about an oncology second opinion.\n\nWhat is the question for the second opinion?\nBefore travel, the referral desk answers questions about requesting an oncology second opinion.\nStart with the question the referring clinician wants the specialist to consider. Put it in a sentence that can travel with the file. If the patient has a separate question, list it in their own words so the receiving team can see both perspectives.\n\nDefine the handover\nStart with the administrative decision that the referring team needs from the receiving institution. Record who owns that question, where the reply should go, and what the visitor can reasonably be told while the answer is pending.\n\nKeep a dated index of reports\nThe intake team asks for the dates and issuing facilities of any available pathology and imaging reports.\nFor each report already available, note its date, the issuing facility and the type of report. Keep the original wording for the facility name. If two documents have similar names, those details help the coordinator identify which one is being discussed.\n\nWhat did the receiving team actually confirm?\nAcknowledgement of the records does not confirm a specialist appointment.\nWhen you update the patient, distinguish the item received from the decision still pending. A handover note can say “documents received; appointment awaiting confirmation” when that matches the reply. Record who will check back and which question remains open.\n\nService information for the referring team\nThe request form has fields for the referring clinician’s question and a contact person for the reply.\nThe coordinator explains the private submission route before any records are transferred.\nBefore discussing a consultation date, the team tells the referring clinic which items are outstanding.",
+          "cta": "If you coordinate referrals, contact the institution through an official channel to ask about its process."
+        },
+        "zh": {
+          "title": "肿瘤专科第二意见：转介团队需要交接什么",
+          "body": "在新加坡协助转介的团队，可以参考澄湾国际医疗中心的以下服务说明，准备与肿瘤专科第二意见有关的首次咨询。\n\n这次第二诊疗意见最希望回答什么问题？\n转诊服务台可在来华前答复有关肿瘤专科第二诊疗意见的流程咨询。\n先写清转诊医生希望专科医生考虑的核心问题，用一句能随资料一起交接的话表达。如果患者还有自己的问题，另用其原话列出，让接收团队了解双方关注的重点。\n\n界定交接事项\n先明确转介团队等待接收机构答复的行政事项，记录谁负责追问、回复应发给谁，以及答复前可以向来访者说明什么。\n\n给已有报告做一份带日期的索引\n接收团队会询问已有病理报告、影像报告的日期与出具机构。\n为手头已有的每份报告记下日期、出具机构和报告类型。保留机构名称的原始写法。两份文件名称相近时，这些信息能帮助协调员辨别讨论的是哪一份。\n\n接收方的回执具体确认了什么？\n确认收到资料不代表专科门诊预约已经确认。\n向患者更新进展时，分清对方收到了什么、还有什么决定未作出。若与实际回复一致，可在交接记录中写“资料已收，预约待确认”，并记下由谁跟进、还需回答什么问题。\n\n供转介团队参考的服务信息\n申请表设有转诊医生希望讨论的问题及回复联系人两个栏目。\n协调员会先说明资料的私密递交渠道。\n团队在讨论会诊日期前，先告知转诊方还缺哪些材料。",
+          "cta": "如果您负责转介协调，请通过机构的官方渠道了解转介流程。"
+        },
+        "source": "translation"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "name": "读取活动简报",
+      "detail": "Singapore · 1 个渠道"
+    },
+    {
+      "name": "建立事实依据",
+      "detail": "已索引 R01、R02、R03、R04、R05、R06"
+    },
+    {
+      "name": "分渠道撰写",
+      "detail": "转诊协作简报 · LinkedIn"
+    },
+    {
+      "name": "运行风险筛查",
+      "detail": "0 条规则提示，匹配结果供审核人复核。"
+    },
+    {
+      "name": "进入人工审核",
+      "detail": "1 份英文草稿等待签核。"
+    }
+  ],
+  "runId": "40db40b5a4c24ae8850044947124c97d",
+  "createdAt": "2026-11-26T09:20:30.201+00:00"
+}
